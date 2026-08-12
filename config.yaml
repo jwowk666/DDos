@@ -1,0 +1,29 @@
+mode: safe
+max_requests: 30
+interval: 1.0
+
+targets:
+  phone: ""
+  email: ""
+  smtp_server: ""
+  sip_host: ""
+  telegram_bot_token: ""
+  telegram_chat_id: ""
+  whatsapp_token: ""
+  whatsapp_phone_id: ""
+  whatsapp_to: ""
+  facebook_token: ""
+  facebook_page_id: ""
+  instagram_username: ""
+  instagram_password: ""
+  instagram_media_id: ""
+
+sms_carrier: att
+smtp_host: localhost
+smtp_port: 25
+smtp_user: ""
+smtp_password: ""
+smtp_tls: false
+
+sip_port: 5060
+sip_timeout: 3.0
